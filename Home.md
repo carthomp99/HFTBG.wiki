@@ -5,3 +5,5 @@ NPCs:
 Quests:
 
 Locations:
+
+Encounters:
