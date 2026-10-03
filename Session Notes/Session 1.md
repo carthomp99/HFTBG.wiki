@@ -22,6 +22,17 @@ The Lungs of the Broken God.
 - [See 'The Broken God - Crusche Proper'](../Quests/Mainline.md)
 
 ## Session Notes
-
+- Dicky Mobe - The great white squid
+- Darian is kicked from the Sonnerie
+- The Phalyngians abandoned Corellon for Ioun worship in San Tapaz
+- Darian said he wants to bring magic back to his homeland
+- The grog at Agatha's Tavern tastes like death
+- They have seen the Leper Queen and the knife. Morgan narrowly avoided death.
+- Judas got very angry at Luca. Luca won 47 GP gambling while discussing important matters.
+- Darian got cucked. Quite insane
+- Captain Morgan Careful Hargrove
 
 ## Post-session
+- Two of Faelynn's rats are dead
+- Luca has organized a meeting with the poor girl who slept with the dead priest. This will happen in the morning in the farms outside of town.
+- The Leper Queen knows the party exists, knows they're searching for her, and knows they're attached to Luca

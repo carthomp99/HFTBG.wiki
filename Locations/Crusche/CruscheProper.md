@@ -1,5 +1,9 @@
 # Crusche Proper
 The river runs along the outer wall of the city to the northwest, where it connects with Puerto Dorado, the Golden Harbor
+Blacksmith
+- Daryl Nixon, Forgemaster
+    - Limited stock, mostly makes tools, occasionally makes weapons for the guard
+
 
 ## The Sonnerie
 Cathedral
