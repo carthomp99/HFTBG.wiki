@@ -4,12 +4,11 @@ Blacksmith
 - Daryl Nixon, Forgemaster
     - Limited stock, mostly makes tools, occasionally makes weapons for the guard
 
-
 ## The Sonnerie
 Cathedral
 Saints'/Sisters' Quarters
 Stables
-- Brother Jean-Luc de la Torre, Quartermaster of the Holy Enforcers
+- Brother Jean-Luc del Mar, Quartermaster of the Holy Enforcers
     - Horses, 100 GP
     - Saddles, 10 GP
 Gardens
@@ -20,6 +19,7 @@ Infirmary/Apothecary
 - Saint Lucas, Dwarf Priest
     - Healing services, if the party lacks time to rest (1-10 GP)
     - 1d4 Temp HP Blessings
+- Angelica Dorado, Human Priestess, Maria's Mother
 
 ## The Crux
 Casino
@@ -35,3 +35,6 @@ Brothels
     - Good company, 1 GP/hr, plus extras
     - Expensive drinks
     - More premiere information
+Cirque de la Torre
+- Ringmaster: Julian Delator
+- Stella
